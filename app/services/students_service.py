@@ -1,7 +1,7 @@
-from models.models import Student, Skill, Analytics
-from db.db import students, analytics, get_next_student_id, get_next_analytics_id
+from app.models.models import Student, Skill, Analytics
+from app.db.db import students, analytics, get_next_student_id, get_next_analytics_id
 
-def create_student(name: str, email:str, age: int) -> Student:
+def create_student(name: str, email: str, age: int) -> Student:
     student = Student(
         id = get_next_student_id(),
         name = name,

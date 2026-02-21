@@ -7,4 +7,7 @@ requires-python = ">=3.14"
 dependencies = [
     "fastapi>=0.129.0",
     "uvicorn>=0.41.0",
+    "streamlit>=1.28.0",
+    "pandas>=2.0.0",
+    "plotly>=5.17.0",
 ]

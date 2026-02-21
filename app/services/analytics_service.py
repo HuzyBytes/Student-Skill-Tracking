@@ -1,5 +1,5 @@
-from models.models import Analytics
-from db.db import analytics, get_next_analytics_id
+from app.models.models import Analytics
+from app.db.db import analytics, get_next_analytics_id
 
 def create_analytics(student_id: int, skill_id: int, proficiency: int, assesment_score: int) -> Analytics:
     analytics_entry = Analytics(

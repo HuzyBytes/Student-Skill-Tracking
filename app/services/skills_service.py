@@ -1,5 +1,5 @@
-from models.models import Skill
-from db.db import skills, get_next_skill_id
+from app.models.models import Skill
+from app.db.db import skills, get_next_skill_id
 
 def create_skill(name:str) -> Skill:
     skill = Skill(

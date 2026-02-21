@@ -1,4 +1,4 @@
-from models.models import Student, Skill, Analytics
+from app.models.models import Student, Skill, Analytics
 
 students: list[Student] = []
 skills: list[Skill] = []     
